@@ -5,12 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-title" content="Health Dashboard" />
-<meta name="theme-color" content="#0f766e" />
-<link rel="manifest" href="manifest.webmanifest" />
-<link rel="apple-touch-icon" href="icon.svg" />
 <title>Health Dashboard — Bob Silver</title>
 <style>
   :root{
@@ -71,53 +65,59 @@
     table.weekly th,table.weekly td,table.sleep th,table.sleep td{padding:8px 5px}
   }
 </style>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Health Dashboard">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.svg">
 </head>
 <body>
 <div class="wrap">
 
-  <p class="pill">Apple Health · Nov 30 – Dec 27, 2026</p>
+  <p class="pill">Apple Health · Dec 3–30, 2026</p>
   <h1>Health Dashboard</h1>
-  <p class="sub">Four weeks of Apple Health data, plus your food log (Nov 10 – Dec 27). Last updated Monday, Dec 28, 2026 — trends use the 28 complete days Nov 30 – Dec 27. Today, Dec 28, is a partial day (3,357 steps so far) and is excluded from every average, not read as inactivity.</p>
+  <p class="sub">Four weeks of Apple Health data, plus your food log. Last updated Thursday, Dec 31, 2026 — trends use the 28 complete days Dec 3–30. Today, Dec 31, is a partial-sync day so far (642 steps, basal 33 kcal at query time) and is excluded from every average, not read as inactivity.</p>
 
   <div class="kpis">
     <div class="kpi">
-      <div class="label">Weight — latest (Dec 27)</div>
+      <div class="label">Weight — latest (Dec 30)</div>
       <div class="value">254.1 <small>lb</small></div>
-      <div class="delta good">Also 254.1 lb on Dec 26 · 7-day average 255.1 lb (Dec 21–27, 6 readings; no Dec 21 reading) · window low 253.9 lb on Dec 23 — day-to-day readings bounce, the 7-day average is the trend</div>
+      <div class="delta good">Same 254.1 lb on Dec 26, 27, 28, 29 and 30 — identical five days running, so it may be a carried-forward/repeated reading; treat it cautiously · 7-day average 254.8 lb (Dec 24–30, 7 readings) · window low 253.9 lb on Dec 23</div>
     </div>
     <div class="kpi">
       <div class="label">Steps — last 7 days avg</div>
-      <div class="value">5,322 <small>/day</small></div>
-      <div class="delta good">▲ from 4,799/day the week before (Dec 21–27 vs. Dec 14–20) · 28-day average 5,027/day</div>
+      <div class="value">5,076 <small>/day</small></div>
+      <div class="delta good">▲ from 4,971/day the week before (Dec 24–30 vs. Dec 17–23) · 28-day average 4,880/day</div>
     </div>
     <div class="kpi">
       <div class="label">Calories eaten — last 7 days avg</div>
-      <div class="value">1,867 <small>kcal</small></div>
-      <div class="delta good">133 under your 2,000 target · 5 of 7 days at/under target · 48 days logged (Nov 10 – Dec 27) · Dec 25's logged 1,190 may be incomplete, which pulls this average down</div>
+      <div class="value">1,679 <small>kcal</small></div>
+      <div class="delta good">321 under your 2,000 target · 6 of 7 days at/under target · but Dec 25 (1,190) and Dec 30 (1,255) may be incompletely logged, so this average is likely understated</div>
     </div>
     <div class="kpi">
       <div class="label">Resting heart rate</div>
-      <div class="value">52.7 <small>bpm avg</small></div>
-      <div class="delta">Last 7 days — 28-day average 52.5 bpm (23 readings)</div>
+      <div class="value">53.3 <small>bpm avg</small></div>
+      <div class="delta">Last 7 days (Dec 24–30) — 28-day average 52.7 bpm (23 readings)</div>
     </div>
     <div class="kpi">
       <div class="label">Active energy</div>
-      <div class="value">503 <small>kcal/day</small></div>
-      <div class="delta">Plus ~2,200 kcal/day resting burn (last 7 days, Dec 21–27)</div>
+      <div class="value">484 <small>kcal/day</small></div>
+      <div class="delta">Plus ~2,148 kcal/day resting burn (last 7 days, Dec 24–30)</div>
     </div>
   </div>
 
   <section>
     <div class="panel">
       <h2>Weight goal — 240 lb by March 10, 2027</h2>
-      <p class="sec-note">You started calorie counting Nov 10 at about 259 lb (Apple Health). Latest readings: 254.1 lb on both Dec 26 and Dec 27; the 7-day average for Dec 21–27 is 255.1 lb across 6 readings (no Dec 21 reading), and the window low was 253.9 lb on Dec 23. Dec 28 is a partial day and excluded.</p>
-      <div class="goalbar"><div style="width:21%"></div></div>
+      <p class="sec-note">You started calorie counting Nov 10 at about 259 lb (Apple Health). Latest reading: 254.1 lb on Dec 30 — the identical value on Dec 26, 27, 28, 29 and 30, so it may be a carried-forward/repeated reading and should be treated cautiously. The 7-day average for Dec 24–30 is 254.8 lb across 7 readings, and the window low was 253.9 lb on Dec 23. Dec 31 is a partial-sync day and excluded.</p>
+      <div class="goalbar"><div style="width:22%"></div></div>
       <div class="goal-meta">
-        <span>Start ≈ 259 lb</span><span><strong>Now 255.1 lb</strong> (7-day avg) — 15.1 lb to go</span><span>Goal 240 lb</span>
+        <span>Start ≈ 259 lb</span><span><strong>Now 254.8 lb</strong> (7-day avg) — 14.8 lb to go</span><span>Goal 240 lb</span>
       </div>
-      <p style="margin:12px 0 0;font-size:14.5px">Weekly averages moved from <strong>257.9 lb</strong> (Nov 30 – Dec 6, 4 readings) and <strong>255.5 lb</strong> (Dec 7–13, 2 readings) to <strong>255.4 lb</strong> (Dec 14–20, 6 readings) and <strong>255.1 lb</strong> for Dec 21–27 (6 readings). The 28-day average is 255.8 lb across 18 readings. Covering the remaining 15.1 lb (from the 7-day average) in the 73 days from Dec 27 to Mar 10 needs about <strong>1.45 lb per week</strong>. Day-to-day readings still bounce — 253.9 lb on Dec 23, up to 256.6 on Dec 24–25, then 254.1 on Dec 26–27 — so judge it by the 7-day average, not single mornings.</p>
+      <p style="margin:12px 0 0;font-size:14.5px">Weekly averages moved from <strong>257.0 lb</strong> (Dec 3–9, 3 readings) and <strong>255.0 lb</strong> (Dec 10–16, 3 readings) to <strong>255.2 lb</strong> (Dec 17–23, 5 readings) and <strong>254.8 lb</strong> for Dec 24–30 (7 readings). The 28-day average is 255.3 lb across 18 readings. Covering the remaining 14.8 lb (from the 7-day average) in the 70 days from Dec 30 to Mar 10 needs about <strong>1.48 lb per week</strong>. Readings bounced from 253.9 lb on Dec 23 up to 256.6 on Dec 24–25, then sat at exactly 254.1 lb for five straight days (Dec 26–30) — that flat run may be a carried-forward value rather than five fresh weigh-ins, so judge progress by the 7-day average and treat the latest figure cautiously.</p>
       <h3 style="font-size:16px;margin:20px 0 4px">Daily weight readings</h3>
-      <p class="sec-note">Readings on 18 of the 28 days, Nov 30 – Dec 27: Nov 30; Dec 2, 3, 5, 9, 11, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26 and 27. Hover a point for the exact reading.</p>
+      <p class="sec-note">Readings on 18 of the 28 days, Dec 3–30: Dec 3, 5, 9, 11, 15, 16, 17, 18, 19, 20, 23, 24, 25, 26, 27, 28, 29 and 30. Hover a point for the exact reading.</p>
       <div id="weightChart"></div>
     </div>
   </section>
@@ -125,7 +125,7 @@
   <section>
     <div class="panel">
       <h2>Steps — daily, last 4 weeks</h2>
-      <p class="sec-note">Bars are daily step counts (Nov 30 – Dec 27). The line is the 7-day average. Dec 18 (6,956) was the best day of the window, followed by Nov 30 (6,735), Dec 22 (6,463) and Dec 16 (6,293). Dec 5 (2,749), Dec 20 (2,975) and Dec 15 (3,397) were the quietest complete days. Dec 28's partial 3,357 steps so far are not charted and are not inactivity — the day is not yet complete.</p>
+      <p class="sec-note">Bars are daily step counts (Dec 3–30). The line is the 7-day average. Dec 18 (6,956) was the best day of the window, followed by Dec 16 (6,293) and Dec 27 (6,044). Dec 5 (2,749), Dec 20 (2,975) and Dec 15 (3,397) were the quietest complete days. Dec 31's partial-sync 642 steps so far are not charted and are not inactivity — the day has only partly synced.</p>
       <div id="stepsChart"></div>
       <div class="legend"><span><span class="sw" style="background:var(--green)"></span>Daily steps</span><span><span class="sw" style="background:var(--amber)"></span>7-day average</span></div>
     </div>
@@ -134,18 +134,18 @@
   <section>
     <div class="grid2">
       <div class="panel">
-        <h2>Calories in — food log, Nov 30 – Dec 27</h2>
+        <h2>Calories in — food log, Dec 3–30</h2>
         <p class="sec-note">From your photo food log. Estimates run ±20–30%. Dashed line is your 2,000 kcal target. Hover a bar for the day's total.</p>
         <div id="calChart"></div>
         <div class="legend"><span><span class="sw" style="background:var(--green)"></span>At or under target (17 days)</span><span><span class="sw" style="background:var(--amber)"></span>Over target (11 days)</span></div>
-        <p style="font-size:14.5px;margin:12px 0 0">The over-target days: <strong>Dec 1 (2,190)</strong>, <strong>Dec 3 (2,200)</strong>, <strong>Dec 5 (2,335)</strong>, <strong>Dec 6 (2,245)</strong>, <strong>Dec 8 (2,090)</strong>, <strong>Dec 12 (2,400)</strong>, <strong>Dec 13 (2,130)</strong>, <strong>Dec 16 (2,190)</strong>, <strong>Dec 17 (2,355)</strong>, <strong>Dec 22 (2,545)</strong> — the highest day in the log — and <strong>Dec 23 (2,285)</strong>. After those two big days, Dec 24–27 all came in under target (1,740, 1,190, 1,715, 1,955), though Dec 25's logged 1,190 may be incomplete — its final total is unreported — which pulls the recent averages down. The next-lowest days were Dec 14 at 1,270, Dec 10 at 1,320 and Dec 9 at 1,440. Seventeen of the twenty-eight days in this window came in at or under target, averaging 1,883 kcal/day; across the full log (Nov 10 – Dec 27, 48 days) the average is 1,896 kcal/day.</p>
+        <p style="font-size:14.5px;margin:12px 0 0">The over-target days: <strong>Dec 3 (2,200)</strong>, <strong>Dec 5 (2,335)</strong>, <strong>Dec 6 (2,245)</strong>, <strong>Dec 8 (2,090)</strong>, <strong>Dec 12 (2,400)</strong>, <strong>Dec 13 (2,130)</strong>, <strong>Dec 16 (2,190)</strong>, <strong>Dec 17 (2,355)</strong>, <strong>Dec 22 (2,545)</strong> — the highest day in the window — <strong>Dec 23 (2,285)</strong> and <strong>Dec 29 (2,125)</strong>. The last 7 days (Dec 24–30) averaged 1,679 kcal/day, 321 under target, with 6 of 7 days at or under target — but Dec 25 (1,190) and Dec 30 (1,255) may be incompletely logged, so that average is likely understated. The prior 7 days averaged 1,993 kcal/day. Seventeen of the twenty-eight days in this window came in at or under target; the 28-day average is 1,869 kcal/day.</p>
       </div>
       <div class="panel">
         <h2>Calories out — Apple Health burn</h2>
         <p class="sec-note">Average total daily burn (resting + active) vs. average intake, for the last 7 days and the full 28 days. Hover a bar for the exact figure.</p>
         <div id="burnChart"></div>
         <div class="legend"><span><span class="sw" style="background:var(--blue)"></span>Burned (resting + active)</span><span><span class="sw" style="background:var(--amber)"></span>Eaten</span></div>
-        <p style="font-size:14.5px;margin:12px 0 0">Over the last 7 days (Dec 21–27), intake averaged <strong>1,867 kcal/day</strong> against an average total burn of <strong>2,703 kcal/day</strong> (503 active + 2,200 resting) — an estimated deficit around <strong>836 kcal/day</strong>. Across the 28 days, burn averaged 2,488 kcal/day against 1,883 eaten. Treat the deficit as an estimate only, not a fact: photo calories run ±20–30%, Dec 25's logged 1,190 may be incomplete (which would shrink the deficit), and basal burn estimates have run higher in the most recent stretch, so the recent burn figure may run high. The 7-day weight average is 255.1 lb, consistent in direction.</p>
+        <p style="font-size:14.5px;margin:12px 0 0">Over the last 7 days (Dec 24–30), intake averaged <strong>1,679 kcal/day</strong> against an average total burn of <strong>2,632 kcal/day</strong> (484 active + 2,148 resting) — an estimated deficit around <strong>953 kcal/day</strong>. Across the 28 days, burn averaged 2,471 kcal/day against 1,869 eaten. Treat the deficit as an estimate only, not a fact: photo calories run ±20–30%, and Dec 25 (1,190) and Dec 30 (1,255) may be incompletely logged, which would shrink the true deficit. The 7-day weight average is 254.8 lb, consistent in direction — though the repeated 254.1 lb readings mean that, too, should be read cautiously.</p>
       </div>
     </div>
   </section>
@@ -153,19 +153,19 @@
   <section>
     <div class="panel">
       <h2>Weekly trends</h2>
-      <p class="sec-note">Steps and calories eaten are daily averages for each 7-day stretch of this window (Nov 30 – Dec 27). Weight averages use only the days with a reading.</p>
+      <p class="sec-note">Steps and calories eaten are daily averages for each 7-day stretch of this window (Dec 3–30). Weight averages use only the days with a reading.</p>
       <div class="tblwrap">
       <table class="weekly">
         <thead><tr><th>Stretch</th><th>Steps / day</th><th>Eaten kcal / day</th><th>Avg weight</th></tr></thead>
         <tbody>
-          <tr><td>Nov 30 – Dec 6</td><td>4,922</td><td>2,010</td><td>257.9 lb (4 readings)</td></tr>
-          <tr><td>Dec 7–13</td><td>5,067</td><td>1,864</td><td>255.5 lb (2 readings)</td></tr>
-          <tr><td>Dec 14–20</td><td>4,799</td><td>1,792</td><td>255.4 lb (6 readings)</td></tr>
-          <tr><td>Dec 21–27</td><td>5,322</td><td>1,867</td><td>255.1 lb (6 readings)</td></tr>
+          <tr><td>Dec 3–9</td><td>4,650</td><td>1,999</td><td>257.0 lb (3 readings)</td></tr>
+          <tr><td>Dec 10–16</td><td>4,822</td><td>1,806</td><td>255.0 lb (3 readings)</td></tr>
+          <tr><td>Dec 17–23</td><td>4,971</td><td>1,993</td><td>255.2 lb (5 readings)</td></tr>
+          <tr><td>Dec 24–30</td><td>5,076</td><td>1,679*</td><td>254.8 lb (7 readings)</td></tr>
         </tbody>
       </table>
       </div>
-      <p style="font-size:13px;color:var(--muted);margin:10px 0 0">The latest stretch has the highest steps of the window — up about 523/day on the week before — while intake rose from 1,792 to 1,867 kcal/day, still under target (and Dec 25's logged total may be incomplete), and the weight average eased from 255.4 to 255.1 lb. Total burn averaged 2,703 kcal/day over Dec 21–27 and 2,488 kcal/day across the 28 days.</p>
+      <p style="font-size:13px;color:var(--muted);margin:10px 0 0">Steps have risen each stretch — 4,650 → 4,822 → 4,971 → 5,076/day — while logged intake fell to 1,679 kcal/day in the latest stretch (*likely understated: Dec 25 and Dec 30 may be incompletely logged), and the weight average eased to 254.8 lb. Total burn averaged 2,632 kcal/day over Dec 24–30 and 2,471 kcal/day across the 28 days.</p>
     </div>
   </section>
 
@@ -173,36 +173,36 @@
     <div class="grid2">
       <div class="panel">
         <h2>Heart &amp; recovery</h2>
-        <p class="sec-note">Averages across Nov 30 – Dec 27, from Apple Health.</p>
+        <p class="sec-note">Averages across Dec 3–30, from Apple Health.</p>
         <table style="min-width:0">
           <tbody>
-            <tr><td style="text-align:left">Resting heart rate</td><td><strong>52.5 bpm</strong> avg (last 7 days 52.7)</td></tr>
-            <tr><td style="text-align:left">Heart rate variability</td><td><strong>25.4 ms</strong> avg (last 7 days 25.9)</td></tr>
-            <tr><td style="text-align:left">Exercise minutes</td><td><strong>23.9 min/day</strong> — last 7 days</td></tr>
-            <tr><td style="text-align:left">Active energy</td><td><strong>503 kcal/day</strong> — last 7 days</td></tr>
-            <tr><td style="text-align:left">Distance</td><td><strong>3.72 km/day</strong> — last 7 days</td></tr>
+            <tr><td style="text-align:left">Resting heart rate</td><td><strong>52.7 bpm</strong> avg (last 7 days 53.3)</td></tr>
+            <tr><td style="text-align:left">Heart rate variability</td><td><strong>25.7 ms</strong> avg (last 7 days 27.7)</td></tr>
+            <tr><td style="text-align:left">Exercise minutes</td><td><strong>25.1 min/day</strong> — last 7 days</td></tr>
+            <tr><td style="text-align:left">Active energy</td><td><strong>484 kcal/day</strong> — last 7 days</td></tr>
+            <tr><td style="text-align:left">Distance</td><td><strong>3.52 km/day</strong> — last 7 days</td></tr>
           </tbody>
         </table>
-        <p style="font-size:14.5px;margin:12px 0 0">Resting heart rate is holding around 52–53 bpm — a 28-day average of 52.5 bpm across 23 readings, with the last 7 days at 52.7 — and HRV is 25.4 ms over 28 days, 25.9 ms in the last 7. Exercise minutes, active energy and distance for the last 7 days are 23.9 min, 503 kcal and 3.72 km per day; across the 28 days it's 21.9 min/day and 3.59 km/day. Blood pressure has its own section below, and sleep follows it.</p>
+        <p style="font-size:14.5px;margin:12px 0 0">Resting heart rate is holding around 53 bpm — a 28-day average of 52.7 bpm across 23 readings, with the last 7 days at 53.3 — and HRV is 25.7 ms over 28 days, 27.7 ms in the last 7. Exercise minutes, active energy and distance for the last 7 days are 25.1 min, 484 kcal and 3.52 km per day. Blood pressure has its own section below, and sleep follows it.</p>
       </div>
       <div class="panel">
         <h2>Last 7 days at a glance</h2>
-        <p class="sec-note">Dec 21–27, Apple Health + food log. *Dec 25's logged food total may be incomplete.</p>
+        <p class="sec-note">Dec 24–30, Apple Health + food log. *Dec 25 and Dec 30 food totals may be incompletely logged.</p>
         <div class="tblwrap">
         <table style="min-width:0">
           <thead><tr><th>Day</th><th>Steps</th><th>Eaten</th><th>Weight</th></tr></thead>
           <tbody>
-            <tr><td>Mon Dec 21</td><td>5,814</td><td>1,640</td><td>—</td></tr>
-            <tr><td>Tue Dec 22</td><td>6,463</td><td>2,545</td><td>255.2 lb</td></tr>
-            <tr><td>Wed Dec 23</td><td>4,941</td><td>2,285</td><td>253.9 lb</td></tr>
             <tr><td>Thu Dec 24</td><td>5,474</td><td>1,740</td><td>256.6 lb</td></tr>
             <tr><td>Fri Dec 25</td><td>4,185</td><td>1,190*</td><td>256.6 lb</td></tr>
             <tr><td>Sat Dec 26</td><td>4,331</td><td>1,715</td><td>254.1 lb</td></tr>
             <tr><td>Sun Dec 27</td><td>6,044</td><td>1,955</td><td>254.1 lb</td></tr>
+            <tr><td>Mon Dec 28</td><td>5,793</td><td>1,775</td><td>254.1 lb</td></tr>
+            <tr><td>Tue Dec 29</td><td>5,092</td><td>2,125</td><td>254.1 lb</td></tr>
+            <tr><td>Wed Dec 30</td><td>4,614</td><td>1,255*</td><td>254.1 lb</td></tr>
           </tbody>
         </table>
         </div>
-        <p style="font-size:13px;color:var(--muted);margin:10px 0 0">Dec 22 was the week's best step day at 6,463, and Dec 23 brought the window weight low of 253.9 lb. Two of the seven days were over target on eating (Dec 22 at 2,545, the highest day in the log, and Dec 23 at 2,285); the other five were at/under target, though Dec 25's logged 1,190 may be incomplete. Weight bounced from 253.9 (Dec 23) to 256.6 (Dec 24–25) and back to 254.1 on Dec 26–27; the 7-day average is 255.1 lb across 6 readings (no Dec 21 reading).</p>
+        <p style="font-size:13px;color:var(--muted);margin:10px 0 0">Dec 27 was the week's best step day at 6,044. Only one of the seven days was over target on eating (Dec 29 at 2,125); the other six were at/under target, though Dec 25 (1,190) and Dec 30 (1,255) may be incompletely logged. Weight read 256.6 lb on Dec 24–25, then exactly 254.1 lb on each of Dec 26–30 — a flat run that may be a carried-forward reading. The 7-day average is 254.8 lb across 7 readings.</p>
       </div>
     </div>
   </section>
@@ -210,19 +210,19 @@
   <section>
     <div class="panel">
       <h2>Blood pressure</h2>
-      <p class="sec-note">Readings from your Omron cuff, synced into Apple Health. No new readings since Dec 23: the latest is 129/76 (Dec 23), after 127/77.3 on Dec 21. The 7-day average for Dec 21–27, across the 2 days with readings, is 128/76.7. This window has 3 daily points (Nov 30, Dec 21, Dec 23) averaging 125/75.9; eight daily points in total since Oct 23 — still few for a firm trend, but the recent pair sits a little above your late-November ~118–121 range and well below the Nov 20 spike.</p>
+      <p class="sec-note">Readings from your Omron cuff, synced into Apple Health. No new readings since Dec 23, and none at all in the last 7 days (Dec 24–30): the latest is 129/76 (Dec 23), after a Dec 21 daily average of 127/77.3. The average of those two daily averages is 128/76.7. Eight daily points in total since Oct 23 — still few for a firm trend, but the recent pair sits a little above your late-November ~118–121 range and well below the Nov 20 spike.</p>
       <div class="tblwrap">
       <table style="min-width:0">
         <tbody>
           <tr><td style="text-align:left">Latest reading</td><td><strong>129/76</strong> — Dec 23</td></tr>
-          <tr><td style="text-align:left">Previous reading</td><td><strong>127/77.3</strong> — Dec 21</td></tr>
-          <tr><td style="text-align:left">7-day average (Dec 21–27)</td><td><strong>128/76.7</strong> (2 days with readings)</td></tr>
-          <tr><td style="text-align:left">Average of this window's daily points</td><td><strong>125/75.9</strong> (3 daily points, Nov 30 – Dec 23)</td></tr>
+          <tr><td style="text-align:left">Previous daily average</td><td><strong>127/77.3</strong> — Dec 21</td></tr>
+          <tr><td style="text-align:left">Average of the two December daily points</td><td><strong>128/76.7</strong> (Dec 21 &amp; Dec 23)</td></tr>
+          <tr><td style="text-align:left">Readings in the last 7 days (Dec 24–30)</td><td><strong>None</strong> — no newer readings</td></tr>
           <tr><td style="text-align:left">Average of all daily points</td><td><strong>125.5/77.7</strong> (8 daily points, Oct 23 – Dec 23)</td></tr>
         </tbody>
       </table>
       </div>
-      <p style="font-size:14.5px;margin:12px 0 0">The Nov 20 spike of <strong>149.5/89.5</strong> remains the clear outlier in this set. The Nov 30 re-check of <strong>119/74.5</strong> landed back in your usual ~118–121 range, and the two December readings — <strong>127/77.3</strong> on Dec 21 and <strong>129/76</strong> on Dec 23, averaging 128/76.7 for the week — sit modestly above that range, with no newer readings since Dec 23. This window's three daily points average 125/75.9; the eight-point average since Oct 23 is 125.5/77.7, pulled up by the Nov 20 reading. Still few readings for a firm trend; a few more checks would say whether ~128 is the new level or just two higher days.</p>
+      <p style="font-size:14.5px;margin:12px 0 0">The Nov 20 spike of <strong>149.5/89.5</strong> remains the clear outlier in this set. The Nov 30 re-check of <strong>119/74.5</strong> landed back in your usual ~118–121 range, and the two December daily points — <strong>127/77.3</strong> on Dec 21 and <strong>129/76</strong> on Dec 23, averaging 128/76.7 — sit modestly above that range. There are no newer readings since Dec 23, and none in Dec 24–30. The eight-point average since Oct 23 is 125.5/77.7, pulled up by the Nov 20 reading. Still few readings for a firm trend; a few more checks would say whether ~128 is the new level or just two higher days.</p>
       <div id="bpChart" style="margin-top:14px"></div>
       <div class="legend"><span><span class="sw" style="background:var(--blue)"></span>Systolic</span><span><span class="sw" style="background:var(--green)"></span>Diastolic</span></div>
     </div>
@@ -231,7 +231,7 @@
   <section>
     <div class="panel">
       <h2>Sleep</h2>
-      <p class="sec-note">Overnight data through Nov 16 — no new overnight sleep sessions have synced since Nov 16, and none in this window (checked Dec 28). No new sessions of any kind since the Dec 12 afternoon nap: Saturday Dec 12, 2:28–3:49 PM, about 1h 8m asleep, quality 44, 2 awakenings — counted as a nap, not included in the overnight averages. Apple Health holds 130 sleep sessions in total (117 overnight + 13 naps), May 30 – Dec 12, 2026. The figures below use the 117 overnight nights — sessions starting after 6 PM or before 4 AM with at least 4 hours asleep. The 13 naps run about 1–1.5 hours each and are counted separately.</p>
+      <p class="sec-note">Overnight data through Nov 16 — no overnight sleep sessions in this window (Dec 3–30), and none have synced since Nov 16 (checked Dec 31). The only session synced in this window is the Dec 12 afternoon nap: Saturday Dec 12, 2:28–3:49 PM, about 68 minutes (1h 8m) asleep, quality 44, 2 awakenings — counted as a nap, not included in the overnight averages. Apple Health holds 130 sleep sessions in total (117 overnight + 13 naps), May 30 – Dec 12, 2026. The figures below use the 117 overnight nights — sessions starting after 6 PM or before 4 AM with at least 4 hours asleep. The 13 naps run about 1–1.5 hours each and are counted separately.</p>
       <div class="tblwrap">
       <table class="sleep">
         <thead><tr><th></th><th>Overall — Jun 8 – Nov 16</th><th>Last 4 weeks — Oct 20 – Nov 16</th></tr></thead>
@@ -246,7 +246,7 @@
         </tbody>
       </table>
       </div>
-      <p style="font-size:14.5px;margin:12px 0 0">The last four weeks of overnight data match the full period almost exactly — same 7.5 hours asleep and 8.6 hours in bed, with efficiency and quality within a point — so sleep was <strong>stable, not trending up or down</strong>, as of Nov 16. The Dec 12 afternoon nap (about 1h 8m, quality 44) remains the only sleep session synced since, with nothing new as of Dec 28.</p>
+      <p style="font-size:14.5px;margin:12px 0 0">The last four weeks of overnight data match the full period almost exactly — same 7.5 hours asleep and 8.6 hours in bed, with efficiency and quality within a point — so sleep was <strong>stable, not trending up or down</strong>, as of Nov 16. The Dec 12 afternoon nap (about 68 minutes, quality 44) remains the only sleep session synced in this window, with no overnight sessions and nothing new as of Dec 31.</p>
       <h3 style="font-size:16px;margin:20px 0 4px">Weekly average hours asleep</h3>
       <p class="sec-note">Overnight nights only, weeks starting Monday, Jun 8 – Nov 9, 2026. Hover a bar for the exact average and night count.</p>
       <div id="sleepChart"></div>
@@ -276,65 +276,65 @@
     <h2 style="margin-bottom:10px">What the trends say</h2>
     <div class="insights">
       <div class="insight">
-        <h3>7-day weight average 255.1 lb</h3>
-        <p>Weekly averages went 257.9 → 255.5 → 255.4 → 255.1 lb across the four stretches, with the window low of 253.9 lb on Dec 23 and the latest readings 254.1 lb on Dec 26–27. That leaves 15.1 lb to go from the 7-day average in 73 days (~1.45 lb/week needed). The Dec 23→25 swing (253.9 to 256.6) and back to 254.1 shows why the average, not single mornings, is the trend.</p>
+        <h3>7-day weight average 254.8 lb</h3>
+        <p>Weekly averages went 257.0 → 255.0 → 255.2 → 254.8 lb across the four stretches, with the window low of 253.9 lb on Dec 23. That leaves 14.8 lb to go from the 7-day average in 70 days (~1.48 lb/week needed). But the latest reading, 254.1 lb, is identical on Dec 26, 27, 28, 29 and 30 — it may be a carried-forward value, so treat the recent flat line cautiously until a fresh reading differs.</p>
       </div>
       <div class="insight">
-        <h3>Steps up to 5,322 a day</h3>
-        <p>The last 7 days averaged 5,322 steps/day, up from 4,799 the week before and above the 28-day average of 5,027. Dec 18 was the best day of the window at 6,956 steps, with Nov 30 next at 6,735 and Dec 22 at 6,463. Dec 25 (4,185) was the week's quiet day; Dec 28's partial 3,357 steps so far are excluded, not inactivity.</p>
+        <h3>Steps up to 5,076 a day</h3>
+        <p>The last 7 days averaged 5,076 steps/day, up from 4,971 the week before and above the 28-day average of 4,880 — the fourth straight stretch of rising steps. Dec 18 was the best day of the window at 6,956 steps, with Dec 16 next at 6,293. Dec 25 (4,185) was the week's quiet day; Dec 31's partial-sync 642 steps so far are excluded, not inactivity.</p>
       </div>
       <div class="insight">
         <h3>Calories under target this week</h3>
-        <p>Calories averaged 1,867/day over Dec 21–27 — 133 under target, with 5 of 7 days at/under, and up from 1,792/day the week before. Across the 48 logged days (Nov 10 – Dec 27) it's 1,896/day; in this 28-day window it's 17 of 28 days at or under target, averaging 1,883/day. Dec 25's logged 1,190 may be incomplete, which pulls these averages down.</p>
+        <p>Calories averaged 1,679/day over Dec 24–30 — 321 under target, with 6 of 7 days at/under, and down from 1,993/day the week before. In this 28-day window it's 17 of 28 days at or under target, averaging 1,869/day. Dec 25 (1,190) and Dec 30 (1,255) may be incompletely logged, so the 7-day average is likely understated.</p>
       </div>
       <div class="insight amber">
-        <h3>Two big days, then four under</h3>
-        <p>Dec 22 (2,545, the highest day in the log) and Dec 23 (2,285) were back-to-back over-target days. Dec 24–27 then all came in under target (1,740, 1,190, 1,715, 1,955) — though Dec 25's total may be incomplete — so the week still averaged under target despite the spike.</p>
+        <h3>One over-target day this week</h3>
+        <p>After the back-to-back over-target days of Dec 22 (2,545, the highest in the window) and Dec 23 (2,285), the Dec 24–30 stretch had just one over-target day: Dec 29 at 2,125. The other six days were at/under target — though Dec 25 (1,190) and Dec 30 (1,255) may be incompletely logged, which flatters the week's average.</p>
       </div>
       <div class="insight amber">
         <h3>The deficit is an estimate — but the trend agrees</h3>
-        <p>Logged intake (1,867/day) vs. estimated total burn (2,703/day) over the last 7 days implies a deficit near 836 kcal/day. Photo estimates run ±20–30%, Dec 25's logged total may be incomplete, and basal burn estimates have run higher recently, so don't take 836 literally. Still, the weekly weight average is down to 255.1 lb from 257.9 at the start of the window, consistent in direction.</p>
+        <p>Logged intake (1,679/day) vs. estimated total burn (2,632/day) over the last 7 days implies a deficit near 953 kcal/day. Photo estimates run ±20–30% and Dec 25/Dec 30 may be incompletely logged, so don't take 953 literally — it is an estimate only. Still, the weekly weight average is down to 254.8 lb from 257.0 at the start of the window, consistent in direction, repeated 254.1 lb readings notwithstanding.</p>
       </div>
       <div class="insight">
         <h3>Resting heart rate ~53; BP unchanged since Dec 23</h3>
-        <p>Resting HR averaged 52.7 bpm over the last 7 days against a 28-day average of 52.5, with HRV at 25.9 ms vs. 25.4 overall. Blood pressure has no new readings since Dec 23: 127/77.3 on Dec 21 and 129/76 on Dec 23, a 7-day average of 128/76.7 — modestly above your late-November ~118–121 range and well below the Nov 20 spike of 149.5/89.5.</p>
+        <p>Resting HR averaged 53.3 bpm over the last 7 days against a 28-day average of 52.7, with HRV at 27.7 ms vs. 25.7 overall. Blood pressure has no new readings since Dec 23 and none in Dec 24–30: 127/77.3 on Dec 21 and 129/76 on Dec 23, averaging 128/76.7 — modestly above your late-November ~118–121 range and well below the Nov 20 spike of 149.5/89.5.</p>
       </div>
     </div>
   </section>
 
   <footer>
-    Sources: Apple Health via Muse sync (daily metrics, Nov 30 – Dec 27, 2026; Dec 28 is a partial day — 3,357 steps so far — and is excluded from all averages; resting HR on 23 of 28 days; weight readings on 18 of 28 days — Nov 30 and Dec 2, 3, 5, 9, 11, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27; blood pressure from your Omron cuff, 8 daily points Oct 23 – Dec 23, with no new readings since Dec 23; 130 sleep sessions, May 30 – Dec 12, 2026 — 117 overnight nights through Nov 16 plus 13 naps, including the Dec 12 afternoon nap, with no new sessions since as of Dec 28; see the Sleep section above) and your food log files, Nov 10 – Dec 27, 2026 (Dec 25's logged 1,190 kcal may be incomplete). Weight shown in pounds (Apple Health stores kg). Food calories are photo estimates, ±20–30%. This page is a snapshot from Dec 28, 2026 — ask Muse to rebuild it for fresher data. Not medical advice.
+    Sources: Apple Health via Muse sync (daily metrics, Dec 3–30, 2026; Dec 31 is a partial-sync day — 642 steps, basal 33 kcal at query time — and is excluded from all averages, not read as inactivity; resting HR on 23 of 28 days; weight readings on 18 of 28 days — Dec 3, 5, 9, 11, 15, 16, 17, 18, 19, 20, 23, 24, 25, 26, 27, 28, 29, 30, with 254.1 lb repeated identically Dec 26–30 and possibly carried forward; blood pressure from your Omron cuff, 8 daily points Oct 23 – Dec 23, with no new readings since Dec 23 and none in Dec 24–30; 130 sleep sessions, May 30 – Dec 12, 2026 — 117 overnight nights through Nov 16 plus 13 naps, including the Dec 12 afternoon nap, the only session in this window, with no overnight sessions Dec 3–30; see the Sleep section above) and your food log files through Dec 30, 2026 (Dec 25's logged 1,190 kcal and Dec 30's 1,255 kcal may be incompletely logged, so recent intake averages are likely understated). Weight shown in pounds (Apple Health stores kg). Food calories are photo estimates, ±20–30%. This page is a snapshot from Dec 31, 2026 — ask Muse to rebuild it for fresher data. Not medical advice.
   </footer>
 </div>
 
 <script>
-// ---- Baked data (Apple Health daily metrics, Nov 30 – Dec 27, 2026) ----
-// Dec 28 is a partial day (3,357 steps so far) and is excluded.
+// ---- Baked data (Apple Health daily metrics, Dec 3–30, 2026) ----
+// Dec 31 is a partial-sync day (642 steps so far) and is excluded.
 var stepsData = [
-  ["Nov 30",6735],["Dec 1",5473],["Dec 2",5446],["Dec 3",3664],["Dec 4",4803],
-  ["Dec 5",2749],["Dec 6",5583],["Dec 7",5280],["Dec 8",5078],["Dec 9",5390],
-  ["Dec 10",5946],["Dec 11",4211],["Dec 12",4966],["Dec 13",4601],["Dec 14",4343],
-  ["Dec 15",3397],["Dec 16",6293],["Dec 17",3766],["Dec 18",6956],["Dec 19",5860],
-  ["Dec 20",2975],["Dec 21",5814],["Dec 22",6463],["Dec 23",4941],["Dec 24",5474],
-  ["Dec 25",4185],["Dec 26",4331],["Dec 27",6044]
+  ["Dec 3",3664],["Dec 4",4803],["Dec 5",2749],["Dec 6",5583],["Dec 7",5280],
+  ["Dec 8",5078],["Dec 9",5390],["Dec 10",5946],["Dec 11",4211],["Dec 12",4966],
+  ["Dec 13",4601],["Dec 14",4343],["Dec 15",3397],["Dec 16",6293],["Dec 17",3766],
+  ["Dec 18",6956],["Dec 19",5860],["Dec 20",2975],["Dec 21",5643],["Dec 22",4764],
+  ["Dec 23",4835],["Dec 24",5474],["Dec 25",4185],["Dec 26",4331],["Dec 27",6044],
+  ["Dec 28",5793],["Dec 29",5092],["Dec 30",4614]
 ];
 // Daily weight readings (lb); null = no reading that day (18 readings).
 var weightData = [
-  ["Nov 30",259.4],["Dec 1",null],["Dec 2",257.2],["Dec 3",258.5],["Dec 4",null],
-  ["Dec 5",256.3],["Dec 6",null],["Dec 7",null],["Dec 8",null],["Dec 9",256.3],
-  ["Dec 10",null],["Dec 11",254.6],["Dec 12",null],["Dec 13",null],["Dec 14",null],
-  ["Dec 15",255.9],["Dec 16",254.4],["Dec 17",255.5],["Dec 18",256.1],["Dec 19",255.2],
-  ["Dec 20",255.2],["Dec 21",null],["Dec 22",255.2],["Dec 23",253.9],["Dec 24",256.6],
-  ["Dec 25",256.6],["Dec 26",254.1],["Dec 27",254.1]
+  ["Dec 3",258.5],["Dec 4",null],["Dec 5",256.3],["Dec 6",null],["Dec 7",null],
+  ["Dec 8",null],["Dec 9",256.3],["Dec 10",null],["Dec 11",254.6],["Dec 12",null],
+  ["Dec 13",null],["Dec 14",null],["Dec 15",255.9],["Dec 16",254.4],["Dec 17",255.5],
+  ["Dec 18",256.1],["Dec 19",255.2],["Dec 20",255.2],["Dec 21",null],["Dec 22",null],
+  ["Dec 23",253.9],["Dec 24",256.6],["Dec 25",256.6],["Dec 26",254.1],["Dec 27",254.1],
+  ["Dec 28",254.1],["Dec 29",254.1],["Dec 30",254.1]
 ];
-// Food log kcal; Dec 25's logged 1,190 may be incomplete.
+// Food log kcal; Dec 25 (1,190) and Dec 30 (1,255) may be incompletely logged.
 var calData = [
-  ["Nov 30",1770],["Dec 1",2190],["Dec 2",1590],["Dec 3",2200],["Dec 4",1740],
-  ["Dec 5",2335],["Dec 6",2245],["Dec 7",1940],["Dec 8",2090],["Dec 9",1440],
-  ["Dec 10",1320],["Dec 11",1730],["Dec 12",2400],["Dec 13",2130],["Dec 14",1270],
-  ["Dec 15",1605],["Dec 16",2190],["Dec 17",2355],["Dec 18",1550],["Dec 19",1920],
-  ["Dec 20",1655],["Dec 21",1640],["Dec 22",2545],["Dec 23",2285],["Dec 24",1740],
-  ["Dec 25",1190],["Dec 26",1715],["Dec 27",1955]
+  ["Dec 3",2200],["Dec 4",1740],["Dec 5",2335],["Dec 6",2245],["Dec 7",1940],
+  ["Dec 8",2090],["Dec 9",1440],["Dec 10",1320],["Dec 11",1730],["Dec 12",2400],
+  ["Dec 13",2130],["Dec 14",1270],["Dec 15",1605],["Dec 16",2190],["Dec 17",2355],
+  ["Dec 18",1550],["Dec 19",1920],["Dec 20",1655],["Dec 21",1640],["Dec 22",2545],
+  ["Dec 23",2285],["Dec 24",1740],["Dec 25",1190],["Dec 26",1715],["Dec 27",1955],
+  ["Dec 28",1775],["Dec 29",2125],["Dec 30",1255]
 ];
 // Blood pressure daily points (Omron via Apple Health): [date, systolic, diastolic]
 var bpData = [
@@ -350,10 +350,10 @@ var sleepData = [
   ["Oct 26",7.7,5],["Nov 2",7.9,5],["Nov 9",7.5,7]
 ];
 // Average total burn (basal+active) vs. average intake, kcal/day:
-// [period, burned, eaten]. Last 7 days Dec 21–27; 28 days Nov 30 – Dec 27.
+// [period, burned, eaten]. Last 7 days Dec 24–30; 28 days Dec 3–30.
 var burnData = [
-  ["Last 7 days",2703,1867],
-  ["28 days",2488,1883]
+  ["Last 7 days",2632,1679],
+  ["28 days",2471,1869]
 ];
 
 function cssVar(n){ return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
@@ -414,8 +414,8 @@ function cssVar(n){ return getComputedStyle(document.documentElement).getPropert
     if(v!==null) s+='<circle cx="'+X(j)+'" cy="'+Y(v)+'" r="3.5" fill="'+green+'"><title>'+weightData[j][0]+': '+v.toFixed(1)+' lb</title></circle>';
     if(j%5===0 || j===n-1) s+='<text x="'+X(j)+'" y="'+(H-8)+'" text-anchor="middle" font-size="10.5" fill="'+muted+'">'+weightData[j][0]+'</text>';
   }
-  s+='<text x="'+X(23)+'" y="'+(Y(253.9)+20)+'" text-anchor="end" font-size="12" font-weight="600" fill="'+ink+'">253.9 lb low (Dec 23)</text>';
-  s+='<text x="'+X(27)+'" y="'+(Y(254.1)-10)+'" text-anchor="end" font-size="12" font-weight="600" fill="'+ink+'">254.1 lb (Dec 27)</text>';
+  s+='<text x="'+X(20)+'" y="'+(Y(253.9)+20)+'" text-anchor="end" font-size="12" font-weight="600" fill="'+ink+'">253.9 lb low (Dec 23)</text>';
+  s+='<text x="'+X(27)+'" y="'+(Y(254.1)-10)+'" text-anchor="end" font-size="12" font-weight="600" fill="'+ink+'">254.1 lb (Dec 26–30)</text>';
   s+='</svg>';
   document.getElementById('weightChart').innerHTML=s;
 })();
